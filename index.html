@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASH CONCEPTS | Luxury Fashion</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">BASH CONCEPTS</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        ✨ New Season Collection — Free Shipping On Orders Over $100
+        <a href="#products">Shop Now</a>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <a href="#" class="logo">BASH CONCEPTS</a>
+        <ul class="nav-center" id="navCenter">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#products">Shop</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-right">
+            <button class="nav-icon theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="nav-icon" aria-label="Account">
+                <i class="far fa-user"></i>
+            </button>
+            <button class="nav-icon" aria-label="Wishlist">
+                <i class="far fa-heart"></i>
+            </button>
+            <button class="nav-icon" id="cartToggle" aria-label="Shopping cart">
+                <i class="fas fa-shopping-bag"></i>
+                <span class="cart-count">2</span>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PREMIUM HERO SECTION -->
+    <section class="hero" id="home">
+        <!-- Animated Background -->
+        <div class="hero-bg-elements">
+            <!-- Gradient Orbs -->
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            
+            <!-- Geometric Pattern -->
+            <div class="geometric-pattern"></div>
+            
+            <!-- Floating Particles -->
+            <div class="particles-container">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="hero-container">
+            <div class="hero-grid">
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <div class="hero-decorative-line"></div>
+                    
+                    <div class="hero-label">
+                        <span class="hero-label-icon"></span>
+                        Spring/Summer 2026
+                    </div>
+
+                    <h1 class="hero-title">
+                        <span class="hero-title-main">Timeless</span>
+                        <span class="hero-title-sub">Elegance</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        Discover the pinnacle of luxury fashion. Each piece in our curated 
+                        collection embodies sophistication, crafted with meticulous attention 
+                        to detail and unparalleled quality.
+                    </p>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">500+</div>
+                            <div class="hero-stat-label">Products</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">50K+</div>
+                            <div class="hero-stat-label">Customers</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-number">4.9</div>
+                            <div class="hero-stat-label">Rating</div>
+                        </div>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#products" class="btn-primary">
+                            Explore Collection
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#about" class="btn-secondary">
+                            Our Story
+                            <i class="fas fa-play"></i>
+                        </a>
+                    </div>
+
+                    <div class="hero-scroll-indicator">
+                        <div class="scroll-line"></div>
+                        <span class="scroll-text">Scroll</span>
+                        <div class="scroll-mouse"></div>
+                    </div>
+                </div>
+
+                <!-- Right Visual -->
+                <div class="hero-visual">
+                    <div class="hero-images-wrapper">
+                        <!-- Main Image -->
+                        <div class="hero-image-main">
+                            <div class="hero-accent-badge">
+                                <span class="badge-text">New</span>
+                                <span class="badge-highlight">Arrival</span>
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=800&h=1000&fit=crop" alt="Fashion Hero">
+                        </div>
+
+                        <!-- Secondary Images -->
+                        <div class="hero-image-secondary">
+                            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=600&fit=crop" alt="Fashion">
+                        </div>
+                        <div class="hero-image-secondary">
+                            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=600&fit=crop" alt="Fashion">
+                        </div>
+                    </div>
+
+                    <!-- Floating Cards -->
+                    <div class="floating-card floating-card-1">
+                        <div class="floating-card-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <div class="floating-card-title">Free Shipping</div>
+                        <div class="floating-card-value">$100+</div>
+                    </div>
+
+                    <div class="floating-card floating-card-2">
+                        <div class="floating-card-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="floating-card-title">Premium Quality</div>
+                        <div class="floating-card-value">100%</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Products</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">50K+</div>
+                <div class="stat-label">Happy Customers</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">100+</div>
+                <div class="stat-label">Countries</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">4.9</div>
+                <div class="stat-label">Rating</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section id="collections">
+        <div class="section-header">
+            <div class="section-label">Featured</div>
+            <h2 class="section-title">Our Collections</h2>
+            <p class="section-subtitle">
+                Explore our carefully curated collections designed for the modern individual
+            </p>
+        </div>
+        <div class="collections-grid">
+            <div class="collection-card">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&h=800&fit=crop" alt="Women's Collection">
+                <div class="collection-overlay">
+                    <h3 class="collection-title">Women's</h3>
+                    <a href="#products" class="collection-link">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&h=800&fit=crop" alt="Men's Collection">
+                <div class="collection-overlay">
+                    <h3 class="collection-title">Men's</h3>
+                    <a href="#products" class="collection-link">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="collection-card">
+                <img src="https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=600&h=800&fit=crop" alt="Accessories">
+                <div class="collection-overlay">
+                    <h3 class="collection-title">Accessories</h3>
+                    <a href="#products" class="collection-link">
+                        Explore Collection
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="section-header">
+            <div class="section-label">Categories</div>
+            <h2 class="section-title">Shop By Category</h2>
+        </div>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-icon"><i class="fas fa-tshirt"></i></div>
+                <h3 class="category-name">Clothing</h3>
+                <p class="category-count">240 Items</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon"><i class="fas fa-gem"></i></div>
+                <h3 class="category-name">Jewelry</h3>
+                <p class="category-count">86 Items</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon"><i class="fas fa-shoe-prints"></i></div>
+                <h3 class="category-name">Footwear</h3>
+                <p class="category-count">124 Items</p>
+            </div>
+            <div class="category-card">
+                <div class="category-icon"><i class="fas fa-shopping-bag"></i></div>
+                <h3 class="category-name">Bags</h3>
+                <p class="category-count">58 Items</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section id="products">
+        <div class="section-header">
+            <div class="section-label">Shop</div>
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">
+                Hand-picked favorites from our latest collection
+            </p>
+        </div>
+        <div class="products-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="women">Women</button>
+            <button class="filter-btn" data-filter="men">Men</button>
+            <button class="filter-btn" data-filter="accessories">Accessories</button>
+        </div>
+        <div class="products-grid">
+            <div class="product-card" data-category="women">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=600&fit=crop" alt="Silk Evening Gown">
+                    <div class="product-badge">New</div>
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Women's Dress</div>
+                    <h3 class="product-name">Silk Evening Gown</h3>
+                    <div class="product-price">$459</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=600&fit=crop" alt="Tailored Blazer">
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Men's Suit</div>
+                    <h3 class="product-name">Tailored Blazer</h3>
+                    <div class="product-price">$789</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=600&fit=crop" alt="Leather Shoulder Bag">
+                    <div class="product-badge sale">Sale</div>
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Handbag</div>
+                    <h3 class="product-name">Leather Shoulder Bag</h3>
+                    <div class="product-price">$329 <del>$450</del></div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="women">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=400&h=600&fit=crop" alt="Cashmere Sweater">
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Women's Top</div>
+                    <h3 class="product-name">Cashmere Sweater</h3>
+                    <div class="product-price">$259</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="men">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=400&h=600&fit=crop" alt="Linen Button-Up">
+                    <div class="product-badge">New</div>
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Men's Shirt</div>
+                    <h3 class="product-name">Linen Button-Up</h3>
+                    <div class="product-price">$149</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=400&h=600&fit=crop" alt="Luxury Timepiece">
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Watch</div>
+                    <h3 class="product-name">Luxury Timepiece</h3>
+                    <div class="product-price">$1,299</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="women">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=600&fit=crop" alt="Wool Trench Coat">
+                    <div class="product-badge sale">Sale</div>
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Women's Coat</div>
+                    <h3 class="product-name">Wool Trench Coat</h3>
+                    <div class="product-price">$599 <del>$850</del></div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=400&h=600&fit=crop" alt="Designer Shades">
+                    <div class="product-actions">
+                        <button class="product-action-btn" aria-label="Quick view">
+                            <i class="far fa-eye"></i>
+                        </button>
+                        <button class="product-action-btn add-to-cart" aria-label="Add to cart">
+                            <i class="fas fa-shopping-bag"></i>
+                        </button>
+                        <button class="product-action-btn" aria-label="Add to wishlist">
+                            <i class="far fa-heart"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Sunglasses</div>
+                    <h3 class="product-name">Designer Shades</h3>
+                    <div class="product-price">$299</div>
+                    <div class="product-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Banner -->
+    <section class="featured-banner">
+        <div class="featured-grid">
+            <div class="featured-content">
+                <div class="featured-label">New Collection</div>
+                <h2 class="featured-title">Spring/Summer Essentials</h2>
+                <p class="featured-text">
+                    Discover our newest arrivals featuring timeless pieces designed 
+                    for the modern wardrobe. Each item crafted with exceptional attention 
+                    to detail and premium quality materials.
+                </p>
+                <a href="#products" class="btn-primary">
+                    Shop Collection
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+            <div class="featured-image">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&h=600&fit=crop" alt="Featured Collection">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="section-header">
+            <div class="section-label">Our Story</div>
+            <h2 class="section-title">About BASH CONCEPTS</h2>
+            <p class="section-subtitle">
+                Redefining luxury fashion with timeless elegance
+            </p>
+        </div>
+        <div class="about-grid">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?w=800&h=1000&fit=crop" alt="About BASH CONCEPTS">
+            </div>
+            <div class="about-content">
+                <h3>Crafting Excellence Since 2010</h3>
+                <p>
+                    Founded with a vision to redefine modern luxury, BASH CONCEPTS has become 
+                    synonymous with sophistication and timeless style. Our commitment to 
+                    exceptional craftsmanship and quality is unwavering.
+                </p>
+                <p>
+                    Each piece in our collection is thoughtfully designed and meticulously 
+                    crafted using the finest materials. We believe that true elegance is 
+                    found in the details, and every stitch tells a story of dedication.
+                </p>
+                <p>
+                    Our master artisans combine traditional techniques with contemporary 
+                    innovation to create pieces that transcend trends and stand the test of time.
+                </p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="feature-info">
+                            <h4>Premium Quality</h4>
+                            <p>Finest materials and craftsmanship</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <div class="feature-info">
+                            <h4>Free Shipping</h4>
+                            <p>On orders over $100</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-undo"></i>
+                        </div>
+                        <div class="feature-info">
+                            <h4>Easy Returns</h4>
+                            <p>30-day return policy</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <div class="feature-info">
+                            <h4>24/7 Support</h4>
+                            <p>Dedicated customer service</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header">
+            <div class="section-label">Reviews</div>
+            <h2 class="section-title">What Our Clients Say</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "Exceptional quality and impeccable service. Every piece I've purchased 
+                    has exceeded my expectations. BASH CONCEPTS is my go-to for luxury fashion."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-image">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop" alt="Sophia Anderson">
+                    </div>
+                    <div class="author-info">
+                        <h4>Sophia Anderson</h4>
+                        <p>Fashion Influencer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "The attention to detail is remarkable. Their pieces are timeless and 
+                    the quality speaks for itself. Highly recommend to anyone who values elegance."
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-image">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="James Mitchell">
+                    </div>
+                    <div class="author-info">
+                        <h4>James Mitchell</h4>
+                        <p>Business Executive</p>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <div class="testimonial-stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+                <p class="testimonial-text">
+                    "Outstanding craftsmanship and beautiful designs. The shopping experience 
+                    is seamless and the customer service is top-notch. Absolutely love it!"
+                </p>
+                <div class="testimonial-author">
+                    <div class="author-image">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop" alt="Emma Davis">
+                    </div>
+                    <div class="author-info">
+                        <h4>Emma Davis</h4>
+                        <p>Style Blogger</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram -->
+    <section>
+        <div class="section-header">
+            <div class="section-label">Follow Us</div>
+            <h2 class="section-title">@bashconcepts</h2>
+        </div>
+        <div class="instagram-grid">
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+            <div class="instagram-item">
+                <img src="https://images.unsplash.com/photo-1491637639811-60e2756cc1c7?w=400&h=400&fit=crop" alt="Instagram Post">
+                <div class="instagram-overlay">
+                    <i class="fab fa-instagram instagram-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-content">
+            <h3>Join Our Exclusive List</h3>
+            <p>Subscribe to receive updates, access to exclusive deals, and more.</p>
+            <form class="newsletter-form" id="newsletterForm">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="section-header">
+            <div class="section-label">Get In Touch</div>
+            <h2 class="section-title">Contact Us</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h3>Let's Connect</h3>
+                <p>
+                    Have questions or need assistance? Our dedicated team is here 
+                    to help you with any inquiries you may have.
+                </p>
+                <div class="contact-methods">
+                    <div class="contact-method">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Visit Us</h4>
+                            <p>123 Fashion Avenue, New York, NY 10001</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Call Us</h4>
+                            <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-method-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-method-info">
+                            <h4>Email Us</h4>
+                            <a href="mailto:contact@bashconcepts.com">contact@bashconcepts.com</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                    <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    Send Message
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>BASH CONCEPTS</h3>
+                <p>
+                    Redefining luxury fashion with timeless elegance and exceptional 
+                    craftsmanship. Experience sophistication in every piece.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collections">Collections</a></li>
+                    <li><a href="#products">Shop</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Customer Care</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Amal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Shopping Cart (2)</h3>
+            <button class="cart-close" id="cartClose" aria-label="Close cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <div class="cart-item-image">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=200&h=300&fit=crop" alt="Silk Evening Gown">
+                </div>
+                <div class="cart-item-details">
+                    <h4 class="cart-item-name">Silk Evening Gown</h4>
+                    <p class="cart-item-size">Size: M</p>
+                    <div class="cart-item-quantity">
+                        <button class="qty-btn" aria-label="Decrease quantity">-</button>
+                        <span>1</span>
+                         <button class="qty-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">$459</div>
+                    <button class="cart-remove">Remove</button>
+                </div>
+            </div>
+            <div class="cart-item">
+                <div class="cart-item-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=200&h=300&fit=crop" alt="Product">
+                </div>
+                <div class="cart-item-details">
+                    <h4 class="cart-item-name">Leather Shoulder Bag</h4>
+                    <p class="cart-item-size">Color: Black</p>
+                    <div class="cart-item-quantity">
+                        <button class="qty-btn">-</button>
+                        <span>1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">$329</div>
+                    <button class="cart-remove">Remove</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span>$788</span>
+            </div>
+            <button class="cart-checkout">Proceed to Checkout</button>
+        </div>
+    </div>
+    <!-- Scroll to Top -->
+    <div class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+     <script src="assets/js/script.js"></script>
+</body>
+</html>
